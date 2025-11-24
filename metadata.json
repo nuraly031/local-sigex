@@ -1,0 +1,5 @@
+{
+  "name": "Sigex Signer",
+  "description": "Клиентское приложение для подписания документов через NCALayer",
+  "requestFramePermissions": []
+}

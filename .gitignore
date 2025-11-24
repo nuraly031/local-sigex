@@ -1,0 +1,83 @@
+# -----------------------------------
+# Laravel
+# -----------------------------------
+
+/vendor/
+.env
+.env.*
+!.env.example
+.phpunit.result.cache
+/storage/*.key
+/storage/app/public
+/storage/framework/cache/data
+/storage/logs
+/storage/debugbar
+/bootstrap/cache/*.php
+/public/storage
+/public/hot
+
+# Laravel Telescope
+/telescope
+/storage/telescope
+
+# Laravel Vapor
+.vapor/
+
+# -----------------------------------
+# Node / React / Vite
+# -----------------------------------
+
+/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Vite
+/vite.config.js.timestamp*
+/vite.config.ts.timestamp*
+
+# Build output
+/public/build
+/.vite
+
+# -----------------------------------
+# Operating System
+# -----------------------------------
+
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# IDE / Editor Config
+# -----------------------------------
+
+# PhpStorm / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+.vscode/*
+
+# -----------------------------------
+# Logs / Cache
+# -----------------------------------
+
+*.log
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# -----------------------------------
+# Other
+# -----------------------------------
+
+# Composer artifacts
+composer.lock
+
+# NPM artifacts
+package-lock.json
+
+# Optional: ignore local-only scripts or configs
+/local-only/
